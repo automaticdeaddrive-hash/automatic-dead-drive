@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automatic Dead Drive</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background-color: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+    .logo {
+      max-width: 250px;
+      margin-bottom: 2rem;
+    }
+    .icons {
+      display: flex;
+      gap: 2rem;
+    }
+    .icons a {
+      color: #fff;
+      font-size: 3rem;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+    .icons a:hover {
+      transform: scale(1.2);
+      color: #1DB954; /* Spotify green */
+    }
+    .icons a.instagram:hover {
+      color: #E1306C; /* Instagram pink */
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.jpeg" alt="Automatic Dead Drive logo" class="logo">
+  <div class="icons">
+    <a href="https://open.spotify.com/artist/65cffZYZPzqFHODis10F3B?si=dYtqnBZXR2O4rt29jLlBWw" target="_blank" aria-label="Spotify">
+      <i class="fab fa-spotify"></i>
+    </a>
+    <a href="https://www.instagram.com/automaticdeaddrive?igsh=OXIwNzdjc3RpN3o2&utm_source=qr" target="_blank" aria-label="Instagram" class="instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+</body>
+</html>
